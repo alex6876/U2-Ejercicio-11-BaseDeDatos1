@@ -201,3 +201,6 @@ El sistema modela una estructura de datos relacional para la venta comercializac
 
 
 * Un sector particular incluye la emisión de múltiples tickets pertenecientes a su zona de aforo.
+
+
+<img width="960" height="1280" alt="11" src="https://github.com/user-attachments/assets/94b8a1d6-2086-4749-ac29-24b308375083" />
